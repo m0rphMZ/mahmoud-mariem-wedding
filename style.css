@@ -68,7 +68,7 @@ h2{font-size:clamp(38px,5vw,58px);line-height:1.5;margin-bottom:24px}
 .verse-source{font-size:10px;color:#c8bfaa;margin-top:16px}
 .gold-rule{height:1px;width:55px;background:#bb9c5e;margin:32px auto}
 .quote-caption{font:22px Amiri,serif;color:#e3dac6}
-.day{padding-top:85px;padding-bottom:110px}
+.day{padding-top:85px;padding-bottom:110px;overflow:clip}
 .date-composition{position:relative;max-width:650px;margin:50px auto 30px;display:flex;justify-content:center}
 .date-card{background:#eee5d3;border-radius:170px 170px 0 0;padding:13px;width:290px;position:relative}
 .date-card-inner{border:1px solid #ac925e;border-radius:160px 160px 0 0;min-height:370px;padding:60px 20px 32px;display:flex;align-items:center;flex-direction:column}
